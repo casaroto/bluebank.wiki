@@ -66,4 +66,18 @@ Resposta exemplo:
   }
 ]
 
+## Transferência
+Operações:
+/bluebackend/rest/transferencia/{idCorrentistaOrigem}/{idCorrentistaDestino}/{valor}
+ Exemplo:
+/bluebackend/rest/transferencia/2/1/1000 
+ Efetua transferência de valores 
+
+Resposta exemplo: 
+{
+  "mensagem": "Transferência não efetuada por insuficiência de fundos!",
+   "sucesso": false 
+}
+
+
 
