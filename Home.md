@@ -2,43 +2,68 @@
 
 # Chamadas e objetos da API
 
-## Usuario
+## Correntista
 Operações:
-- /bluebackend/rest/usuario
+/bluebackend/rest/correntista/{cpf}
+ Exemplo:  
+/bluebackend/rest/correntista/58424255135
  Retorna o objeto Correntista do usuário logado
 
 Resposta exemplo: 
 {
-  "nome": "Marcia",
-  "cpf": "191",
-  "agencia": 1000,
-  "conta": 43501,
-  "dac": 4,
+  "idCorrentista": 1,
+  "nome": "Ana Maria",
+  "cpf": "58424255135",
+  "banco": 100,
+  "agencia": 1400,
+  "agenciaDac": 0,
+  "conta": 9,
+  "contaDac": 0,
   "logado": true
 }
 
-## Contas
+## Correntistas autorizados para transferência
 Operações:
-- /bluebackend/rest/contas/transferencias/323
+/bluebackend/rest/correntistas/cadastrados/transferencia/{cpf}
+ Exemplo: 
+/bluebackend/rest/correntistas/cadastrados/transferencia/58424255135
  Retorna lista de objetos Correntistas cadastrados para transfência do usuário logado
 
 Resposta exemplo: 
 [
   {
-    "nome": "Adriana",
-    "cpf": null,
-    "agencia": 0,
-    "conta": 0,
-    "dac": 0,
+    "idCorrentista": 2,
+    "nome": "Maria Luiza",
+    "cpf": "38521876300",
+    "banco": 237,
+    "agencia": 1500,
+    "agenciaDac": 1,
+    "conta": 312132,
+    "contaDac": 1,
     "logado": false
   },
   {
-    "nome": "Carolina",
-    "cpf": null,
-    "agencia": 0,
-    "conta": 0,
-    "dac": 0,
+    "idCorrentista": 3,
+    "nome": "Orlando Silva",
+    "cpf": "33165275670",
+    "banco": 34,
+    "agencia": 1100,
+    "agenciaDac": 2,
+    "conta": 443221,
+    "contaDac": 0,
+    "logado": false
+  },
+  {
+    "idCorrentista": 4,
+    "nome": "Osvaldo Augusto",
+    "cpf": "44044173656",
+    "banco": 33,
+    "agencia": 112,
+    "agenciaDac": 5,
+    "conta": 14050,
+    "contaDac": 2,
     "logado": false
   }
 ]
+
 
